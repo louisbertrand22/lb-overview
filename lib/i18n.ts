@@ -14,7 +14,7 @@ const dictionaries = {
     meta: {
       title: "Louis Bertrand · Chef de projet IT & Architecte SI",
       description:
-        "Produits, plateformes et missions de Louis Bertrand, élève ingénieur EPITA (SIGL) : MagicCards, MySSO, ChickenStude, Cloud Native Platform et plus.",
+        "Produits, plateformes et missions de Louis Bertrand, élève ingénieur EPITA (SIGL) : KipQuiz, MySSO, ChickenStude, Cloud Native Platform et plus.",
     },
     nav: { home: "Accueil", work: "Projets", services: "Services", contact: "Contact", switchTo: "English", skip: "Aller au contenu" },
     hero: {
@@ -104,7 +104,7 @@ const dictionaries = {
     meta: {
       title: "Louis Bertrand · IT Project Manager & IS Architect",
       description:
-        "Products, platforms and engagements by Louis Bertrand, EPITA engineering student (SIGL): MagicCards, MySSO, ChickenStude, Cloud Native Platform and more.",
+        "Products, platforms and engagements by Louis Bertrand, EPITA engineering student (SIGL): KipQuiz, MySSO, ChickenStude, Cloud Native Platform and more.",
     },
     nav: { home: "Home", work: "Work", services: "Services", contact: "Contact", switchTo: "Français", skip: "Skip to content" },
     hero: {

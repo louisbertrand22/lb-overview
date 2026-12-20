@@ -39,8 +39,8 @@ export const services: Service[] = [
     stack: ["Next.js", "TypeScript", "Firestore", "PostgreSQL", "Vercel"],
     proofs: [
       {
-        slug: "magiccards",
-        note: { fr: "En production sur magic-cards.fr, avec web, mobile et abonnement Stripe", en: "Live at magic-cards.fr, with web, mobile and a Stripe subscription" },
+        slug: "kipquiz",
+        note: { fr: "En production sur kipquiz.fr, avec web, mobile et abonnement Stripe", en: "Live at kipquiz.fr, with web, mobile and a Stripe subscription" },
       },
       {
         slug: "quarto",
@@ -76,7 +76,7 @@ export const services: Service[] = [
         note: { fr: "Commande de menus : parcours client, suivi en temps réel, espace administrateur", en: "Menu ordering: customer flow, real-time tracking, admin area" },
       },
       {
-        slug: "magiccards",
+        slug: "kipquiz",
         note: { fr: "Application Expo qui partage les 145 routes API du site", en: "Expo app sharing the site's 145 API routes" },
       },
     ],
@@ -109,7 +109,7 @@ export const services: Service[] = [
         note: { fr: "Un fournisseur OpenID Connect complet, utilisé par mes propres applications", en: "A full OpenID Connect provider, used by my own applications" },
       },
       {
-        slug: "magiccards",
+        slug: "kipquiz",
         note: { fr: "Abonnement Pro Stripe, duels en temps réel, notifications push", en: "Stripe Pro subscription, real-time duels, push notifications" },
       },
     ],
@@ -134,8 +134,8 @@ export const method: { name: Localized; detail: Localized }[] = [
   {
     name: { fr: "Réalisation", en: "Build" },
     detail: {
-      fr: "Développement sur une branche dev, validé sur un environnement de staging avant la production, comme sur MagicCards.",
-      en: "Development on a dev branch, checked on a staging environment before production, as on MagicCards.",
+      fr: "Développement sur une branche dev, validé sur un environnement de staging avant la production, comme sur KipQuiz.",
+      en: "Development on a dev branch, checked on a staging environment before production, as on KipQuiz.",
     },
   },
   {
