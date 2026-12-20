@@ -1,6 +1,6 @@
 import type { Locale, Localized } from "@/lib/i18n";
 import type { Architecture } from "./architecture/types";
-import { magiccardsArchitecture } from "./architecture/magiccards";
+import { kipquizArchitecture } from "./architecture/kipquiz";
 import { myssoArchitecture } from "./architecture/mysso";
 import { sudokuOcrArchitecture } from "./architecture/sudoku-ocr";
 import { arclArchitecture } from "./architecture/arcl";
@@ -82,17 +82,17 @@ const shot = (src: string, width: number, height: number, fr: string, en: string
 
 export const projects: Project[] = [
   {
-    slug: "magiccards",
-    code: "MAGIC",
-    title: "MagicCards",
+    slug: "kipquiz",
+    code: "KIPQZ",
+    title: "KipQuiz",
     world: "products",
     tagline: {
       fr: "Une app de répétition espacée en production, avec web, mobile et son propre SSO",
       en: "A spaced repetition app in production, with web, mobile and its own SSO",
     },
     summary: {
-      fr: "Application de flashcards en production sur magic-cards.fr, fondée sur la répétition espacée (système Leitner à 7 boîtes) : révisions avec cartes 3D, duels en temps réel, quiz chronométrés, séries entre amis, classement, génération de decks par IA (Gemini) et import Anki. Abonnement Pro via Stripe, notifications push, et une application mobile Expo qui partage les 145 routes API du site. Connexion Google en production, et mon propre SSO (MySSO, OIDC/PKCE) en dev et staging.",
-      en: "Flashcard app live at magic-cards.fr, built on spaced repetition (7-box Leitner system): 3D card reviews, real-time duels, timed quizzes, friend streaks, a leaderboard, AI deck generation (Gemini) and Anki import. Pro subscription through Stripe, push notifications, and an Expo mobile app sharing the site's 145 API routes. Google sign-in in production, and my own SSO (MySSO, OIDC/PKCE) in dev and staging.",
+      fr: "Application de flashcards en production sur kipquiz.fr (anciennement MagicCards), fondée sur la répétition espacée (système Leitner à 7 boîtes) : révisions avec cartes 3D, duels en temps réel, quiz chronométrés, séries entre amis, classement, génération de decks par IA (Gemini) et import Anki. Abonnement Pro via Stripe, notifications push, et une application mobile Expo qui partage les 145 routes API du site. Connexion Google en production, et mon propre SSO (MySSO, OIDC/PKCE) en dev et staging.",
+      en: "Flashcard app live at kipquiz.fr (formerly MagicCards), built on spaced repetition (7-box Leitner system): 3D card reviews, real-time duels, timed quizzes, friend streaks, a leaderboard, AI deck generation (Gemini) and Anki import. Pro subscription through Stripe, push notifications, and an Expo mobile app sharing the site's 145 API routes. Google sign-in in production, and my own SSO (MySSO, OIDC/PKCE) in dev and staging.",
     },
     highlights: {
       fr: [
@@ -115,16 +115,16 @@ export const projects: Project[] = [
     role: { fr: "Conception et développement de bout en bout", en: "End-to-end design and development" },
     context: { fr: "Produit personnel en production", en: "Personal product in production" },
     stack: ["Next.js 16", "TypeScript", "Firestore", "Vercel", "Upstash Redis", "Stripe", "Gemini", "Expo"],
-    architecture: magiccardsArchitecture,
-    site: "https://magic-cards.fr",
+    architecture: kipquizArchitecture,
+    site: "https://kipquiz.fr",
     privateCode: true,
     shots: [
-      { ...shot("/work/magiccards_m_home.png", 780, 1688, "Accueil mobile de MagicCards : « Apprenez plus vite, oubliez moins »", "MagicCards mobile home: “Learn faster, forget less”"), device: "phone" },
-      { ...shot("/work/magiccards_m_dashboard.png", 780, 1688, "Tableau de bord MagicCards sur mobile : révision Leitner, modes de jeu et classement entre amis", "MagicCards dashboard on mobile: Leitner review, game modes and friends leaderboard"), device: "phone" },
-      { ...shot("/work/magiccards_m_review.png", 780, 1688, "Révision sur mobile : carte retournée en boîte 5, boutons Raté et Réussi", "Mobile review: flipped card in box 5, Missed and Got it buttons"), device: "phone" },
-      { ...shot("/work/magiccards_m_decks.png", 780, 1688, "« Mes Decks » sur mobile : génération IA, import et cartes à réviser par deck", "“My decks” on mobile: AI generation, import and cards due per deck"), device: "phone" },
-      { ...shot("/work/magiccards_m_progress.png", 780, 1688, "Progression sur mobile : série, révisions à venir et activité de la semaine", "Progress on mobile: streak, upcoming reviews and weekly activity"), device: "phone" },
-      { ...shot("/work/magiccards_m_explore.png", 780, 1688, "Catalogue « Explorer les decks » sur mobile, avec filtres par langue et catégorie", "“Explore decks” catalog on mobile, with language and category filters"), device: "phone" },
+      { ...shot("/work/kipquiz_m_home.png", 780, 1688, "Accueil mobile de KipQuiz : « Apprenez plus vite, oubliez moins »", "KipQuiz mobile home: “Learn faster, forget less”"), device: "phone" },
+      { ...shot("/work/kipquiz_m_dashboard.png", 780, 1688, "Tableau de bord KipQuiz sur mobile : révision Leitner, modes de jeu et classement entre amis", "KipQuiz dashboard on mobile: Leitner review, game modes and friends leaderboard"), device: "phone" },
+      { ...shot("/work/kipquiz_m_review.png", 780, 1688, "Révision sur mobile : carte retournée en boîte 5, boutons Raté et Réussi", "Mobile review: flipped card in box 5, Missed and Got it buttons"), device: "phone" },
+      { ...shot("/work/kipquiz_m_decks.png", 780, 1688, "« Mes Decks » sur mobile : génération IA, import et cartes à réviser par deck", "“My decks” on mobile: AI generation, import and cards due per deck"), device: "phone" },
+      { ...shot("/work/kipquiz_m_progress.png", 780, 1688, "Progression sur mobile : série, révisions à venir et activité de la semaine", "Progress on mobile: streak, upcoming reviews and weekly activity"), device: "phone" },
+      { ...shot("/work/kipquiz_m_explore.png", 780, 1688, "Catalogue « Explorer les decks » sur mobile, avec filtres par langue et catégorie", "“Explore decks” catalog on mobile, with language and category filters"), device: "phone" },
     ],
   },
   {
@@ -137,8 +137,8 @@ export const projects: Project[] = [
       en: "A home-built identity provider, wired into my own applications",
     },
     summary: {
-      fr: "Implémentation SSO personnalisée avec support OpenID Connect et OAuth2, PKCE, gestion du consentement utilisateur et signature JWT RSA. Il sert de fournisseur OpenID Connect à mes applications : Quarto en production, MagicCards en dev et staging.",
-      en: "Custom Single Sign-On implementation with OpenID Connect and OAuth2 support, PKCE, user consent management and RSA JWT signing. It acts as the OpenID Connect provider for my applications: Quarto in production, MagicCards in dev and staging.",
+      fr: "Implémentation SSO personnalisée avec support OpenID Connect et OAuth2, PKCE, gestion du consentement utilisateur et signature JWT RSA. Il sert de fournisseur OpenID Connect à mes applications : Quarto en production, KipQuiz en dev et staging.",
+      en: "Custom Single Sign-On implementation with OpenID Connect and OAuth2 support, PKCE, user consent management and RSA JWT signing. It acts as the OpenID Connect provider for my applications: Quarto in production, KipQuiz in dev and staging.",
     },
     highlights: {
       fr: [
@@ -146,14 +146,14 @@ export const projects: Project[] = [
         "Écran de consentement listant les permissions demandées",
         "Jetons JWT signés en RS256, clé publique sur /jwks.json, refresh tokens en rotation",
         "Tableau de bord : sessions actives, applications autorisées et révocation",
-        "Clients réels : Quarto en production, MagicCards en dev et staging",
+        "Clients réels : Quarto en production, KipQuiz en dev et staging",
       ],
       en: [
         "OpenID Connect and OAuth2 with PKCE",
         "Consent screen listing the requested permissions",
         "RS256-signed JWTs, public key on /jwks.json, rotating refresh tokens",
         "Dashboard: active sessions, authorized applications and revocation",
-        "Real clients: Quarto in production, MagicCards in dev and staging",
+        "Real clients: Quarto in production, KipQuiz in dev and staging",
       ],
     },
     role: { fr: "Conception et développement", en: "Design and development" },
@@ -628,7 +628,7 @@ export const projects: Project[] = [
   },
 ];
 
-export const featuredSlugs = ["magiccards", "mysso", "quarto", "chickenstude", "sudoku-ocr"] as const;
+export const featuredSlugs = ["kipquiz", "mysso", "quarto", "chickenstude", "sudoku-ocr"] as const;
 
 export const getProject = (slug: string) => projects.find((p) => p.slug === slug);
 
@@ -700,7 +700,7 @@ export const systemMap: {
 } = {
   lanes: [
     { id: "identity", label: { fr: "Identité", en: "Identity" }, nodes: ["mysso"] },
-    { id: "products", label: { fr: "Produits en ligne", en: "Live products" }, nodes: ["magiccards", "quarto", "chickenstude", "sudoku-ocr"] },
+    { id: "products", label: { fr: "Produits en ligne", en: "Live products" }, nodes: ["kipquiz", "quarto", "chickenstude", "sudoku-ocr"] },
     { id: "platforms", label: { fr: "Hébergement et données", en: "Hosting and data" }, nodes: ["vercel", "firebase", "streamlit"] },
   ],
   platforms: {
@@ -708,16 +708,16 @@ export const systemMap: {
       name: "Vercel",
       kind: "PaaS",
       role: {
-        fr: "Héberge MagicCards et Quarto, ainsi que le front de MySSO",
-        en: "Hosts MagicCards and Quarto, plus the MySSO frontend",
+        fr: "Héberge KipQuiz et Quarto, ainsi que le front de MySSO",
+        en: "Hosts KipQuiz and Quarto, plus the MySSO frontend",
       },
     },
     firebase: {
       name: "Firebase",
       kind: "BaaS",
       role: {
-        fr: "Firestore pour MagicCards, Realtime Database pour Quarto, hébergement et données de ChickenStude",
-        en: "Firestore for MagicCards, Realtime Database for Quarto, hosting and data for ChickenStude",
+        fr: "Firestore pour KipQuiz, Realtime Database pour Quarto, hébergement et données de ChickenStude",
+        en: "Firestore for KipQuiz, Realtime Database for Quarto, hosting and data for ChickenStude",
       },
     },
     streamlit: {
@@ -728,10 +728,10 @@ export const systemMap: {
   },
   hostedOn: { mysso: "Vercel · Render · Supabase" },
   edges: [
-    { from: "mysso", to: "magiccards", kind: "auth", label: "OIDC · PKCE · dev/staging" },
+    { from: "mysso", to: "kipquiz", kind: "auth", label: "OIDC · PKCE · dev/staging" },
     { from: "mysso", to: "quarto", kind: "auth", label: "OIDC · prod" },
-    { from: "magiccards", to: "vercel", kind: "host", label: "Next.js" },
-    { from: "magiccards", to: "firebase", kind: "host", label: "Firestore" },
+    { from: "kipquiz", to: "vercel", kind: "host", label: "Next.js" },
+    { from: "kipquiz", to: "firebase", kind: "host", label: "Firestore" },
     { from: "quarto", to: "vercel", kind: "host", label: "Vite" },
     { from: "quarto", to: "firebase", kind: "host", label: "Realtime Database" },
     { from: "chickenstude", to: "firebase", kind: "host", label: "Hosting" },

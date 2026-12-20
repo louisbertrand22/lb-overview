@@ -1,12 +1,12 @@
 import type { Architecture } from "./types";
 
 /**
- * Source: magic-cards.fr/architecture.html, read from the code (branch dev, 1276d4d, 28 September 2026),
- * cross-checked with magic-cards.fr/stack. Where the two differ (sign-in), the code-derived page wins.
+ * Source: kipquiz.fr/architecture.html, read from the code (branch dev, 1276d4d, 28 September 2026),
+ * cross-checked with kipquiz.fr/stack. Where the two differ (sign-in), the code-derived page wins.
  */
-export const magiccardsArchitecture: Architecture = {
+export const kipquizArchitecture: Architecture = {
   source: {
-    url: "https://magic-cards.fr/architecture.html",
+    url: "https://kipquiz.fr/architecture.html",
     note: {
       fr: "Relevé dans le code, branche dev, 28 septembre 2026",
       en: "Read from the code, dev branch, 28 September 2026",

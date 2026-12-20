@@ -30,7 +30,7 @@ export const myssoArchitecture: Architecture = {
       label: { fr: "Clients", en: "Clients" },
       host: "",
       items: [
-        { name: "Applis clientes OIDC", detail: { fr: "Quarto en production, MagicCards en dev · client_id, PKCE, redirect_uri déclarée", en: "Quarto in production, MagicCards in dev · client_id, PKCE, declared redirect_uri" } },
+        { name: "Applis clientes OIDC", detail: { fr: "Quarto en production, KipQuiz en dev · client_id, PKCE, redirect_uri déclarée", en: "Quarto in production, KipQuiz in dev · client_id, PKCE, declared redirect_uri" } },
         { name: "Navigateur", detail: { fr: "Suit les redirections de /authorize · cookies HttpOnly", en: "Follows /authorize redirects · HttpOnly cookies" } },
         { name: "Frontend MySSO", detail: { fr: "Next.js 16 · React 19 · login, consentement, dashboard, admin", en: "Next.js 16 · React 19 · sign-in, consent, dashboard, admin" } },
       ],

@@ -6,6 +6,13 @@ const nextConfig: NextConfig = {
   experimental: {
     globalNotFound: true,
   },
+  // MagicCards was renamed KipQuiz: keep the old project URLs working
+  async redirects() {
+    return [
+      { source: "/work/magiccards", destination: "/work/kipquiz", permanent: true },
+      { source: "/:lang(fr|en)/work/magiccards", destination: "/:lang/work/kipquiz", permanent: true },
+    ];
+  },
   images: {
     formats: ["image/avif", "image/webp"],
   },
