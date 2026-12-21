@@ -6,6 +6,7 @@ import { sudokuOcrArchitecture } from "./architecture/sudoku-ocr";
 import { arclArchitecture } from "./architecture/arcl";
 import { minishellArchitecture } from "./architecture/minishell";
 import { minicodeArchitecture } from "./architecture/minicode";
+import { signalArchitecture } from "./architecture/signal";
 
 /**
  * Every entry is sourced from louis-bertrand.fr and the live products themselves (checked October 2026).
@@ -397,7 +398,7 @@ export const projects: Project[] = [
     },
     highlights: {
       fr: [
-        "Collecte toutes les deux heures sur GitHub Actions, sur 106 sources : 83 sites et flux, 23 comptes X",
+        "Collecte toutes les deux heures sur un serveur dédié, GitHub Actions en secours, sur 106 sources : 83 sites et flux, 23 comptes X",
         "Classement par type de source, sujet et impact ; promotions et mises à jour mineures filtrées",
         "Doublons regroupés par rapprochement sémantique et concordance d'entités",
         "Qwen3 1.7B exécuté localement par llama.cpp, avec deux contrôles distincts : sans validation, le texte est écarté",
@@ -406,7 +407,7 @@ export const projects: Project[] = [
         "Nouvelles fiches écrites directement en base : aucun commit ni build pour publier",
       ],
       en: [
-        "Collection every two hours on GitHub Actions, across 106 sources: 83 sites and feeds, 23 X accounts",
+        "Collection every two hours on a dedicated server, with GitHub Actions as a backup, across 106 sources: 83 sites and feeds, 23 X accounts",
         "Ranking by source type, topic and impact; promotions and minor updates filtered out",
         "Duplicates grouped through semantic matching and entity overlap",
         "Qwen3 1.7B run locally through llama.cpp, with two separate checks: text that fails is dropped",
@@ -415,9 +416,10 @@ export const projects: Project[] = [
         "New cards written straight to the database: no commit or build needed to publish",
       ],
     },
-    role: { fr: "Conception et développement de bout en bout", en: "End-to-end design and development" },
+    role: { fr: "Conception et développement, en binôme", en: "Design and development, as a pair" },
     context: { fr: "Projet personnel en ligne", en: "Live personal project" },
     stack: ["JavaScript", "Python", "Supabase", "PostgreSQL", "llama.cpp", "Qwen3", "GitHub Actions", "Vercel"],
+    architecture: signalArchitecture,
     stat: {
       value: { fr: "106", en: "106" },
       label: { fr: "sources suivies, collecte toutes les deux heures", en: "sources tracked, collected every two hours" },
