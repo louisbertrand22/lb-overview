@@ -304,14 +304,14 @@ export const projects: Project[] = [
       en: "My EPITA courses turned into visual, interactive revision pages",
     },
     summary: {
-      fr: "Plateforme de révision 100 % statique sur cortex.louis-bertrand.fr : mes cours EPITA SIGL réécrits en pages visuelles, enrichies et interactives. Chaque leçon suit le support du cours, et tout ce qui vient d'ailleurs (état de l'art, bonnes pratiques, retour terrain) est isolé dans des encadrés « Deep dive » qui citent leurs sources. Diagrammes Mermaid, visualisations animées en React, quiz et « 5 choses à retenir » par séance, recherche plein texte générée au build et installation en PWA. Deux matières en ligne : Architecture AI Driven (S9) et « L'IA expliquée de zéro », un cours écrit pour un lycéen de seconde.",
-      en: "A 100% static revision platform at cortex.louis-bertrand.fr: my EPITA SIGL courses rewritten as visual, enriched and interactive pages. Each lesson follows the course material, and anything from elsewhere (state of the art, best practices, field experience) sits in separate “Deep dive” boxes that cite their sources. Mermaid diagrams, animated React visualisations, quizzes and “5 things to remember” for each session, full-text search built at compile time and PWA install. Two subjects online: AI Driven Architecture (S9) and “AI explained from scratch”, a course written for a 15-year-old high school student.",
+      fr: "Plateforme de révision 100 % statique sur cortex.louis-bertrand.fr : mes cours EPITA SIGL réécrits en pages visuelles, enrichies et interactives. Chaque leçon suit le support du cours, et tout ce qui vient d'ailleurs (état de l'art, bonnes pratiques, retour terrain) est isolé dans des encadrés « Deep dive » qui citent leurs sources. Diagrammes Mermaid, visualisations animées en React, quiz et « 5 choses à retenir » par séance, recherche plein texte générée au build et installation en PWA. Trois matières en accès libre, écrites pour les non-spécialistes : « L'IA expliquée de zéro », « Économie, finance et bourse » et « Philosophie : penser par soi-même ». Les matières EPITA, elles, sont protégées par mot de passe.",
+      en: "A 100% static revision platform at cortex.louis-bertrand.fr: my EPITA SIGL courses rewritten as visual, enriched and interactive pages. Each lesson follows the course material, and anything from elsewhere (state of the art, best practices, field experience) sits in separate “Deep dive” boxes that cite their sources. Mermaid diagrams, animated React visualisations, quizzes and “5 things to remember” for each session, full-text search built at compile time and PWA install. Three subjects are open to everyone and written for non-specialists: “AI explained from scratch”, “Economics, finance and the stock market” and “Philosophy: thinking for yourself”. The EPITA subjects are password-protected.",
     },
     highlights: {
       fr: [
         "Site 100 % statique : Astro et MDX, aucune dépendance réseau à l'exécution",
         "Contenu du cours et enrichissements séparés visuellement, sources citées",
-        "15 visualisations interactives en React et motion : tokenizer, température, fenêtre de contexte, embeddings, chunking RAG…",
+        "87 visualisations interactives en React et motion : prédiction du mot suivant, neurone, carnet d'ordres, diversification, dilemme du tramway…",
         "Diagrammes Mermaid qui suivent le thème clair ou sombre",
         "Recherche plein texte Pagefind, index généré au build",
         "PWA installable, service worker hors ligne, SEO avec JSON-LD par leçon",
@@ -319,7 +319,7 @@ export const projects: Project[] = [
       en: [
         "100% static site: Astro and MDX, no network dependency at runtime",
         "Course content and enrichments visually separated, sources cited",
-        "15 interactive React and motion visualisations: tokenizer, temperature, context window, embeddings, RAG chunking…",
+        "87 interactive React and motion visualisations: next-word prediction, neuron, order book, diversification, trolley problem…",
         "Mermaid diagrams that follow the light or dark theme",
         "Pagefind full-text search, index built at compile time",
         "Installable PWA, offline service worker, SEO with JSON-LD per lesson",
@@ -329,11 +329,17 @@ export const projects: Project[] = [
     context: { fr: "Projet personnel en ligne", en: "Live personal project" },
     stack: ["Astro 7", "MDX", "React 19", "Tailwind CSS 4", "Mermaid", "Pagefind", "Vercel"],
     stat: {
-      value: { fr: "6", en: "6" },
-      label: { fr: "leçons en ligne sur 2 matières", en: "lessons online across 2 subjects" },
+      value: { fr: "25", en: "25" },
+      label: { fr: "leçons en accès libre sur 3 matières", en: "open lessons across 3 subjects" },
     },
     site: "https://cortex.louis-bertrand.fr",
     repo: "https://github.com/louisbertrand22/Cortex",
+    shots: [
+      shot("/work/cortex_accueil.png", 2880, 1800, "Accueil de Cortex : « Muscler le cortex, un cours à la fois »", "Cortex home page: “Train your cortex, one course at a time”"),
+      shot("/work/cortex_lecon.png", 2880, 1800, "Leçon « Comment ChatGPT écrit » : modèle de langage miniature avec probabilités du mot suivant et réglage de la température", "“How ChatGPT writes” lesson: miniature language model with next-word probabilities and a temperature slider"),
+      shot("/work/cortex_simulateur.png", 2880, 1800, "Leçon de finance : simulateur de diversification d'un portefeuille d'actions", "Finance lesson: stock portfolio diversification simulator"),
+      shot("/work/cortex_cours.png", 2880, 1800, "Bibliothèque des cours publics : IA, économie et philosophie, avec l'avancement par matière", "Public course library: AI, economics and philosophy, with progress per subject"),
+    ],
   },
   {
     slug: "chess",
