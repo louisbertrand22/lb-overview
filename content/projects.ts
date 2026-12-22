@@ -120,12 +120,12 @@ export const projects: Project[] = [
     site: "https://kipquiz.fr",
     privateCode: true,
     shots: [
-      { ...shot("/work/kipquiz_m_home.png", 780, 1688, "Accueil mobile de KipQuiz : « Apprenez plus vite, oubliez moins »", "KipQuiz mobile home: “Learn faster, forget less”"), device: "phone" },
-      { ...shot("/work/kipquiz_m_dashboard.png", 780, 1688, "Tableau de bord KipQuiz sur mobile : révision Leitner, modes de jeu et classement entre amis", "KipQuiz dashboard on mobile: Leitner review, game modes and friends leaderboard"), device: "phone" },
-      { ...shot("/work/kipquiz_m_review.png", 780, 1688, "Révision sur mobile : carte retournée en boîte 5, boutons Raté et Réussi", "Mobile review: flipped card in box 5, Missed and Got it buttons"), device: "phone" },
-      { ...shot("/work/kipquiz_m_decks.png", 780, 1688, "« Mes Decks » sur mobile : génération IA, import et cartes à réviser par deck", "“My decks” on mobile: AI generation, import and cards due per deck"), device: "phone" },
-      { ...shot("/work/kipquiz_m_progress.png", 780, 1688, "Progression sur mobile : série, révisions à venir et activité de la semaine", "Progress on mobile: streak, upcoming reviews and weekly activity"), device: "phone" },
-      { ...shot("/work/kipquiz_m_explore.png", 780, 1688, "Catalogue « Explorer les decks » sur mobile, avec filtres par langue et catégorie", "“Explore decks” catalog on mobile, with language and category filters"), device: "phone" },
+      { ...shot("/work/kipquiz_clair_home.png", 780, 1688, "Accueil mobile de KipQuiz : « Apprends plus vite, oublie moins »", "KipQuiz mobile home: “Learn faster, forget less”"), device: "phone" },
+      { ...shot("/work/kipquiz_clair_dashboard.png", 780, 1688, "Tableau de bord KipQuiz sur mobile : objectif du jour, carte du jour et modes de jeu", "KipQuiz dashboard on mobile: daily goal, card of the day and game modes"), device: "phone" },
+      { ...shot("/work/kipquiz_clair_review.png", 780, 1688, "Révision sur mobile : carte retournée en boîte 7, boutons Raté et Réussi", "Mobile review: flipped card in box 7, Missed and Got it buttons"), device: "phone" },
+      { ...shot("/work/kipquiz_clair_decks.png", 780, 1688, "« Mes Decks » sur mobile : génération IA, templates et cartes à réviser par deck", "“My decks” on mobile: AI generation, templates and cards due per deck"), device: "phone" },
+      { ...shot("/work/kipquiz_clair_progress.png", 780, 1688, "Progression sur mobile : série, révisions à venir et activité de la semaine", "Progress on mobile: streak, upcoming reviews and weekly activity"), device: "phone" },
+      { ...shot("/work/kipquiz_clair_explore.png", 780, 1688, "Catalogue « Explorer les decks » sur mobile, avec deck de la semaine et filtres par catégorie", "“Explore decks” catalog on mobile, with deck of the week and category filters"), device: "phone" },
     ],
   },
   {
@@ -427,9 +427,9 @@ export const projects: Project[] = [
     site: "https://signal-app.fr",
     repo: "https://github.com/louisbertrand22/signal",
     shots: [
-      { ...shot("/work/signal_m_fil.png", 780, 1688, "Fil de Signal sur mobile en thème sombre : rubriques, tri par mentions et fiches avec « Lire le décryptage »", "Signal feed on mobile in dark theme: sections, sort by likes and cards with “Read the briefing”"), device: "phone" },
-      { ...shot("/work/signal_m_decryptage.png", 780, 1688, "Décryptage d'une annonce : les faits, ce que ça change, puis les rubriques à déplier", "Briefing of an announcement: the facts, what changes, then expandable sections"), device: "phone" },
-      { ...shot("/work/signal_m_explorer.png", 780, 1688, "Onglet Explorer en thème clair : recherche par sujet ou source et filtres par rubrique", "Explore tab in light theme: search by topic or source and section filters"), device: "phone" },
+      { ...shot("/work/signal_clair_fil.png", 780, 1688, "Fil de Signal sur mobile en thème clair : rubriques, tri par mentions « j'aime » et fiches avec « Lire le décryptage »", "Signal feed on mobile in light theme: sections, sort by likes and cards with “Read the briefing”"), device: "phone" },
+      { ...shot("/work/signal_clair_decryptage.png", 780, 1688, "Décryptage d'une annonce : les faits, ce que ça change, puis les rubriques à déplier", "Briefing of an announcement: the facts, what changes, then expandable sections"), device: "phone" },
+      { ...shot("/work/signal_clair_explorer.png", 780, 1688, "Onglet Explorer en thème clair : recherche par sujet ou source et filtres par rubrique", "Explore tab in light theme: search by topic or source and section filters"), device: "phone" },
     ],
   },
   {
