@@ -334,6 +334,12 @@ export const projects: Project[] = [
     },
     site: "https://cortex.louis-bertrand.fr",
     repo: "https://github.com/louisbertrand22/Cortex",
+    shots: [
+      shot("/work/cortex_accueil.png", 2880, 1800, "Accueil de Cortex : « Muscler le cortex, un cours à la fois »", "Cortex home page: “Train your cortex, one course at a time”"),
+      shot("/work/cortex_lecon.png", 2880, 1800, "Leçon « Comment ChatGPT écrit » : modèle de langage miniature avec probabilités du mot suivant et réglage de la température", "“How ChatGPT writes” lesson: miniature language model with next-word probabilities and a temperature slider"),
+      shot("/work/cortex_simulateur.png", 2880, 1800, "Leçon de finance : simulateur de diversification d'un portefeuille d'actions", "Finance lesson: stock portfolio diversification simulator"),
+      shot("/work/cortex_cours.png", 2880, 1800, "Bibliothèque des cours publics : IA, économie et philosophie, avec l'avancement par matière", "Public course library: AI, economics and philosophy, with progress per subject"),
+    ],
   },
   {
     slug: "chess",
