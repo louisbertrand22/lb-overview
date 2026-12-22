@@ -32,7 +32,7 @@ const dictionaries = {
     },
     manifestoLabel: "Approche",
     manifesto:
-      "Je relie la stratégie et la technique : du schéma directeur au déploiement sur Kubernetes, je construis des systèmes fiables, simples à exploiter et clairs pour ceux qui les utilisent. Mon objectif : que chaque produit arrive en production, et y reste",
+      "Je cadre le besoin, je développe et je mets en ligne. Ensuite, je maintiens",
     featured: {
       label: "En production",
       title: "Produits livrés",
@@ -122,7 +122,7 @@ const dictionaries = {
     },
     manifestoLabel: "Approach",
     manifesto:
-      "I bridge strategy and engineering: from IT master plans to Kubernetes deployments, I build reliable systems that are simple to run and clear to the people who use them. My goal: every product reaches production, and stays there",
+      "I scope the need, build it and put it online. Then I maintain it",
     featured: {
       label: "In production",
       title: "Shipped products",
